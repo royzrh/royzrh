@@ -13,3 +13,5 @@ I share what I learn and build on my personal website.
 ### Connect
 
 [Website](https://royzhao.cn) · [LinkedIn](https://www.linkedin.com/in/zhaorunhan/) · [Email](mailto:royzhao.zrh@gmail.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=royzrh&label=Profile%20views&color=6b7280&style=flat)
