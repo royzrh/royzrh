@@ -1,8 +1,10 @@
 # Hi, I'm Roy Zhao!
 
-I'm an undergraduate student in Optoelectronic Information Science and Engineering at Shenzhen University (SZU).
+I'm an undergraduate student majoring in Optoelectronic Information Science and Engineering at Shenzhen University (SZU).
 
-I share what I learn and build on my personal website.
+My academic interests include nonlinear optics, atmospheric science, and ptychography. I'm always open to exchanging ideas and learning from others in these fields.
+
+On my [personal website](https://royzhao.cn), I share what I learn, document my projects, and record moments from everyday life.
 
 ### Projects
 
