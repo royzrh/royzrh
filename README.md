@@ -5,7 +5,7 @@
 
 ## About me
 
-I’m an optoelectronics undergraduate at Shenzhen University. I work on computational imaging and diffractive optics, and build tools for working with images.
+I’m Roy Zhao, an optoelectronics undergraduate at Shenzhen University. I’m interested in optical design, machine vision, optical neural networks, and embedded systems. Away from my desk, I enjoy photography, hiking, and travel.
 
 [**Website**](https://royzhao.cn/)　　[Research](https://royzhao.cn/academic/)　　[Photography](https://royzhao.cn/photography/)　　[LinkedIn](https://www.linkedin.com/in/zhaorunhan/)　　[Email](mailto:hello@royzhao.cn)
 
