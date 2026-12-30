@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-color-dark.webp">
-  <img src="./assets/profile-color-light.webp" alt="Roy Zhao" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-mark-dark.webp">
+  <img src="./assets/profile-mark-light.webp" alt="ZHAO monogram and travel photography" width="100%">
 </picture>
 
 ## About me
